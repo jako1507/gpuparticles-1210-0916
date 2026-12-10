@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GPU Particles</string>
+    <string name="mode_gravity">GRAVITATSIYA</string>
+    <string name="mode_explosion">PORTLASH</string>
+    <string name="mode_galaxy">3D GALAKTIKA</string>
+    <string name="btn_reset">RESET</string>
+    <string name="gpu_waiting">GPU: kutilmoqda…</string>
+    <string name="hint_gravity">Barmoq — tortishish markazi va girdob. Ikkinchi barmoq — itaradi. Zarrachalar pastga tushib, devordan sakraydi.</string>
+    <string name="hint_explosion">Ekranga teging — portlash to‘lqini. Ushlab turing — zarrachalar markazdan qochadi. Barmoqsiz har 2.6 s da avtomatik portlash.</string>
+    <string name="hint_galaxy">Barmoq bilan galaktikani egilting: tortishish va girdob spiral orbitalarni buzadi, so‘ng ular qayta shakllanadi.</string>
+    <string name="err_native">Native kutubxona yuklanmadi (libnative-lib.so). APK to‘liq yig‘ilmagan bo‘lishi mumkin.</string>
+    <string name="err_es3">Bu qurilma OpenGL ES 3.0 ni qo‘llab-quvvatlamaydi, dvigatel ishga tushirilmadi.</string>
+</resources>
